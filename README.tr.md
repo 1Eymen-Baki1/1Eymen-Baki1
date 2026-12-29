@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/hero.svg" width="100%" alt="Mavi ve turkuaz yıldız çinilerden bir duvarda Eymen Yiğit Baki yazısı">
+  <img src="assets/hero.svg" width="100%" alt="Mavi ve turkuaz yıldız çinilerden bir duvarda Eymen Baki yazısı">
 </p>
 
 <p align="center"><a href="README.md">English</a> | Türkçe</p>

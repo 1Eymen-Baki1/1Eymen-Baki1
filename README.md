@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/hero.svg" width="100%" alt="Eymen Yiğit Baki, spelled out in a wall of blue and turquoise star tiles">
+  <img src="assets/hero.svg" width="100%" alt="Eymen Baki, spelled out in a wall of blue and turquoise star tiles">
 </p>
 
 <p align="center">English | <a href="README.tr.md">Türkçe</a></p>
